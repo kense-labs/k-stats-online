@@ -1,6 +1,6 @@
 package {
     name = "stats_online"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1642 K 在线统计 (科学计算与智能 / 概率与统计)"
