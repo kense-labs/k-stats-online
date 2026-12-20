@@ -1,6 +1,6 @@
 # k-stats-online
 
-K1642 · 在线统计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1642 · 在线统计 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Welford 单遍在线均值/方差/极值累加器，忽略 NaN 缺失值并在自由度不足时标记未定义。
 
@@ -11,7 +11,7 @@ Welford 单遍在线均值/方差/极值累加器，忽略 NaN 缺失值并在�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import stats_online;`：
 
 ```sh
-k add kense-labs/k-stats-online --version "^0.1.0"
+k add kense-labs/k-stats-online --version "^0.1.1"
 k lock
 k audit
 ```
