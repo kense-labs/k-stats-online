@@ -1,4 +1,4 @@
-namespace core;
+namespace stats_online_core;
 
 import std;
 import math;

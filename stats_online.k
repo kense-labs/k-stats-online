@@ -2,7 +2,7 @@ namespace stats_online;
 
 import std;
 import math;
-import .internal.core;
+import .internal.stats_online_core;
 
 struct OnlineState {
     ok:       bool = false,
@@ -38,7 +38,7 @@ fn update(xs: const f64[:], ddof: i64) -> OnlineState {
         if !is_finite(x) {
             return OnlineState { ok: false, rc: 2, .. };
         }
-        core::welford_step(cnt, mean, m2, x);
+        stats_online_core::welford_step(cnt, mean, m2, x);
     }
     if cnt <= ddof {
         return OnlineState { ok: false, rc: 3, count: cnt, missing: miss, mean: mean, variance: 0.0, defined: false };
