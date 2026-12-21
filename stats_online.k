@@ -14,14 +14,14 @@ struct OnlineState {
     defined:  bool = false,
 }
 
-fn online_diagnostic(rc: i64) -> const u8[:] {
+inline fn online_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid ddof parameter"; }
     if rc == 2 { return "infinite observation"; }
     return "insufficient degrees of freedom";
 }
 
-fn update(xs: const f64[:], ddof: i64) -> OnlineState {
+inline fn update(xs: const f64[:], ddof: i64) -> OnlineState {
     if ddof < 0 || ddof > 2 {
         return OnlineState { ok: false, rc: 1, .. };
     }
